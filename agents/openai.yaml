@@ -1,0 +1,4 @@
+interface:
+  display_name: "ミニマルデザイン"
+  short_description: "DADSの原則で明快かつアクセシブルなミニマルデザインを作成"
+  default_prompt: "$minimal-design を使って、この成果物を明快でアクセシブルなDADS風ミニマルデザインに整えてください。"
